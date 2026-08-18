@@ -1,0 +1,16 @@
+{
+  "title": "Z-City Content",
+  "type": "ServerContent",
+  "tags": [
+    "roleplay",
+    "realism",
+    "fun"
+  ],
+  "ignore": [
+    "*.qc",
+    "*.qci",
+    "*.smd",
+    "*.vrd",
+    "*.dll"
+  ]
+}

@@ -1,0 +1,9 @@
+"SpriteCard"
+{
+    "$basetexture" "particles/ins_fireball"
+    "$vertexalpha" "1"
+    "$vertexcolor" "1"
+    "$translucent" "1"
+    "$additive" "1"
+    "$overbrightfactor" "1"
+}

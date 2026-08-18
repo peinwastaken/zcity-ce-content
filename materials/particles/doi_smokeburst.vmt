@@ -1,0 +1,12 @@
+"SpriteCard"
+{
+$basetexture "particles/ins_smokeburst"
+`$vertexalpha 1
+`$vertexcolor 1
+`$translucent 1
+`$depthblend 1
+`$depthblendscale 50
+$overbrightfactor 1.1
+`$vertexfogamount 1.0
+}
+

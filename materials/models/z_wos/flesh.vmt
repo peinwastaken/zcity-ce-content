@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/z_wos/flesh"
+    "$model" "1"
+    "$color2" "[0.8 0.8 0.8]"
+}

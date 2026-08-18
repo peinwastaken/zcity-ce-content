@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	$basetexture "DisTac/41/mask"
+	"$halflambert" "1"
+	$envmap "models/reflections/cubetest"
+
+	"$rimlight" "1"
+	"$rimlightexponent" "2"
+	"$rimlightboost" ".2"
+}

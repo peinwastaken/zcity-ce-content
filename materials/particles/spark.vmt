@@ -1,0 +1,13 @@
+"SpriteCard"
+{
+$basetexture "particles/sparksheet"
+`$vertexalpha 1
+`$vertexcolor 1
+`$translucent 1
+`$additive 1
+`$depthblend 1
+`$depthblendscale 50
+$overbrightfactor 2
+`$vertexfogamount 1.0
+}
+
